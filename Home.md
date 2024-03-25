@@ -25,4 +25,4 @@ Providing legal research in the field of blockchain technology and cryptocurrenc
 
 ## Guidelines
 
-[IP Policy Handbook]()
+[IP-Policy-Handbook]()
