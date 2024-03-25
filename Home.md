@@ -25,4 +25,4 @@ Providing legal research in the field of blockchain technology and cryptocurrenc
 
 ## Guidelines
 
-[IP-Policy-Handbook]()
+[Policy-Handbook](https://github.com/lexDAO/LexDAO-Design-Assets/wiki/IP-Policy-Handbook)
