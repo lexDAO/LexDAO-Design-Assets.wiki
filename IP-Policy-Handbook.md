@@ -2,7 +2,7 @@
 
 ## Trademarks
 
-```LexDAO```® is an [protected](https://tsdr.uspto.gov/#caseNumber=97828729) word within [class 45](https://tmgns.search.ipaustralia.gov.au/descriptions?class=45) which covers
+```LexDAO```® is an [protected](https://tsdr.uspto.gov/#caseNumber=97828729&caseSearchType=US_APPLICATION&caseType=DEFAULT&searchType=statusSearch) word within [class 45](https://tmgns.search.ipaustralia.gov.au/descriptions?class=45) which covers
 + Legal Information services
 + Legal Support services
   + KaliDAO - Riccardian contracts with entity formation
