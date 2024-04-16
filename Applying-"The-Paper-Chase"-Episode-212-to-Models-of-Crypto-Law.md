@@ -1,3 +1,4 @@
+_Work in progress!_
 
 [Episode 212](https://www.youtube.com/watch?v=1oY8CZyZPwQ) of "The Paper Chase" can be taken as an allegorical argument for advancing from Szabo’s model of crypto law to Zamfir’s model.
 
