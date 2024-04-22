@@ -1,6 +1,6 @@
 | Attribution | Contribution | License | LexDAO usage [^1] |
 |---------|--------------|---------|--------------|
-| @sourSummer7 | commentary | CC-BY-NC | Fair dealings - edu exception |
+| @sourSummer7 | [commentary](https://github.com/lexDAO/LexDAO-Design-Assets/wiki/Models-of-Crypto-Law-(commentary)) | CC-BY-NC | Fair dealings - edu exception |
 
 <!-- FIFO ??? makes it easy for that dopamine hit for the most recent contributor -->
 
