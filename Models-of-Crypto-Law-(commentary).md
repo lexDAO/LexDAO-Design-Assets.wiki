@@ -29,9 +29,11 @@ If we read the episode as a pro-Zamfir allegory, a human-in-the-loop approach to
 
 [^Esen]: Esen Esener | BlockchainGov (researcher). (2024). _Adaptive Governance for Blockchain Networks_. Stanford Journal of Blockchain Law & Policy v7(1). Retrieved [from](https://stanford-jblp.pubpub.org/pub/adaptive-governance-blockchain-networks)
 
-[^CleanApp18]: CleanApp (2018) The Wood-Zamfir Governance Debates: Two of the sharpest mind disagree_Crypto Law Review. Retrieved [from](https://medium.com/cryptolawreview/the-wood-zamfir-governance-debates-80e92436a457)
+[^CleanApp18]: CleanApp (2018) _The Wood-Zamfir Governance Debates: Two of the sharpest mind disagree_ Crypto Law Review. Retrieved [from](https://medium.com/cryptolawreview/the-wood-zamfir-governance-debates-80e92436a457)
 
 [^CleanApp19]: CleanApp (2019) _Zamfir v. Szabo on Governance & Law: The CryptoLaw debate is heating up_. Crypto Law Review. Retrieved [from](https://medium.com/cryptolawreview/zamfir-v-szabo-on-governance-law-68b2d4bce7b7)
+
+[^Liu] Liu, Yue, et al. _Defining blockchain governance principles: A comprehensive framework._ Information systems 109 (2022). Retrieved [from](https://arxiv.org/pdf/2110.13374.pdf)
 
 [^Walch]: Walch, Angela (2019). _In code (rs) we trust: Software developers as fiduciaries in public blockchains._ Chapter in Regulating Blockchain. Techno-Social and Legal Challenges, edited by Philipp Hacker, Ioannis Lianos, Georgios Dimitropoulos & Stefan Eich, Oxford University Press, 2019. Retrieved [from](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3203198)
 
