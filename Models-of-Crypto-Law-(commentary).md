@@ -1,5 +1,4 @@
 @soursuumer7 _Work in progress!_ /tba\
-@drllau PS anywhere you see a [^] link to a specific time in the video
 
 # Allegorical 
 
